@@ -1,0 +1,5 @@
+__pycache__/
+.pytest_cache/
+*.pkl.gz
+data/wipo_*.tsv
+data/*.trang-thai.json
